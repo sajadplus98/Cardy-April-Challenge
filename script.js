@@ -74,26 +74,23 @@ form.addEventListener("submit", async function (e) {
     phone2: phone2.value,
   };
 
+  // 🔥 show loading immediately
+  btn.innerText = "Processing...";
+  btn.disabled = true;
+
   try {
-    await fetch(scriptURL, {
+    fetch(scriptURL, {
       method: "POST",
-      mode: "no-cors", // 🔥 مهم
+      mode: "no-cors",
       headers: {
         "Content-Type": "application/json",
       },
       body: JSON.stringify(data),
     });
 
-    // عرض البوب أب
+    // 🔥 show success immediately (no waiting)
     popup.style.display = "flex";
-
-    setTimeout(() => {
-      popup.style.display = "none";
-      form.reset();
-      checkForm();
-    }, 2000);
   } catch (error) {
     alert("Something went wrong!");
-    console.error(error);
   }
 });
