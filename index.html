@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sports Challenge Registration</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- Logo -->
+      <div class="logo">Logo</div>
+
+      <!-- Title -->
+      <h1>Sports Challenge</h1>
+      <p>Fill in your details to secure your spot 🎯</p>
+
+      <!-- Form -->
+      <form id="form">
+        <!-- Person 1 -->
+        <div class="form-group">
+          <h3>Person 1</h3>
+
+          <input type="text" id="name1" placeholder="Example: محمد احمد" />
+          <input type="text" id="phone1" placeholder="Example: 07xxxxxxxxx" />
+        </div>
+
+        <!-- Person 2 -->
+        <div class="form-group">
+          <h3>Person 2</h3>
+
+          <input type="text" id="name2" placeholder="Example: محمد احمد" />
+          <input type="text" id="phone2" placeholder="Example: 07xxxxxxxxx" />
+        </div>
+
+        <!-- Checkbox -->
+        <div class="checkbox">
+          <label>
+            <input type="checkbox" id="agree" />
+            <span>I agree with the terms and policies</span>
+          </label>
+        </div>
+
+        <!-- Button -->
+        <button id="submitBtn" disabled>Confirm Booking</button>
+      </form>
+    </div>
+
+    <!-- Popup -->
+    <div class="popup" id="popup">
+      <div class="popup-content">
+        <h2>✅ Registration Successful</h2>
+        <p>Your booking has been confirmed!</p>
+      </div>
+    </div>
+
+    <!-- Link JS -->
+    <script src="script.js"></script>
+  </body>
+</html>
